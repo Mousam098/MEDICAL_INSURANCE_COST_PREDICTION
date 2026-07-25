@@ -1,0 +1,39 @@
+# Virtual environments
+insuranceenv/
+venv/
+env/
+.venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large generated files
+*.zip
+
+# Optional trained model exclusion
+# Uncomment these lines if the model file is too large
+# *.pkl
+# *.joblib
